@@ -56,10 +56,18 @@ I approach software development from a systems and architecture perspective rath
 
 ### Databases & Tools _(Core)_
 
-![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248)
+![MongoDB Atlas](https://img.shields.io/badge/MongoDB%20Atlas-161B22?style=flat-square&logo=mongodb&logoColor=47A248)
 ![Mongoose](https://img.shields.io/badge/Mongoose-161B22?style=flat-square&logo=mongoose&logoColor=E05D44)
+![Database-per-Service](https://img.shields.io/badge/Pattern-Database--per--Service-161B22?style=flat-square&labelColor=232F3E)
 ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032)
 ![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB)
+
+### Observability & Production Operations _(Core)_
+
+![Datadog](https://img.shields.io/badge/Datadog-161B22?style=flat-square&logo=datadog&logoColor=9B6BFF)
+![Structured Logging](https://img.shields.io/badge/Logging-Structured%20%26%20Contextual-161B22?style=flat-square&labelColor=232F3E)
+![Distributed Tracing](https://img.shields.io/badge/Tracing-Distributed%20%26%20Correlation%20IDs-161B22?style=flat-square&labelColor=232F3E)
+![Alerting & Troubleshooting](https://img.shields.io/badge/Operations-Alerting%20%26%20Troubleshooting-161B22?style=flat-square&labelColor=232F3E)
 
 ---
 
@@ -70,6 +78,8 @@ I approach software development from a systems and architecture perspective rath
 - **API Governance & Cloud-Native Architecture** - Contract-first OpenAPI workflows, AWS API Gateway governance, and Infrastructure as Code.
 - **Multi-Agent Systems & RAG** - Orchestration vs. specialization topologies, grounded retrieval, guardrails, and evaluation gates.
 - **AI-SDLC** - Integrating AI tooling and structured engineering workflows into everyday software design, implementation, and review.
+- **Data Ownership & Database-per-Service** - Building microservices on MongoDB Atlas and Mongoose with clear data ownership, service boundaries, data modeling, schema management, and cross-service data synchronization.
+- **Observability & Production Operations** - Monitoring and troubleshooting production backend services with Datadog, contextual structured logging in Node.js/NestJS with tracking and correlation IDs (`tId`), distributed tracing, error tracking, alerting, and service health reliability.
 
 ---
 
